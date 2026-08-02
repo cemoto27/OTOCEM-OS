@@ -17,3 +17,35 @@ Project Status:
 
 Owner:
 Cem Oto Elektrik Elektronik
+---
+
+# Project Roadmap
+
+## Phase 1
+- Research Bot
+
+## Phase 2
+- Database
+
+## Phase 3
+- AI Engine
+
+## Phase 4
+- Mobile Application
+
+## Phase 5
+- Web Platform
+
+---
+
+# Current Status
+
+🟢 Planning Completed
+
+🟡 Database Design
+
+⚪ Development
+
+⚪ Testing
+
+⚪ Release
